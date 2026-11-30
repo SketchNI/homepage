@@ -140,6 +140,7 @@ export let mails: Array<object> = [
 
 export let dev_links = [
   { label: "Portainer", href: "https://port.jinjo.lan" },
+  { label: "Cockpit", href: "https://cockpit.jinjo.lan/" },
   { label: "Billing", href: "https://billing.sketchni.uk" },
   { label: "Immich", href: "https://img.sketchni.uk/" },
   { label: "Mailpit", href: "https://mailpit.jinjo.lan/" },
