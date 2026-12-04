@@ -143,6 +143,9 @@ export let dev_links = [
   { label: "Cockpit", href: "https://cockpit.jinjo.lan/" },
   { label: "Billing", href: "https://billing.sketchni.uk" },
   { label: "Immich", href: "https://img.sketchni.uk/" },
+  { label: "CRM", href: "https://crm.sketchni.uk/" },
+  { label: "Navidrome", href: "https://muse.sketchni.uk/" },
+  { label: "Wiki", href: "https://wiki.sketchni.uk/" },
   { label: "Mailpit", href: "https://mailpit.jinjo.lan/" },
   { label: "Madhouse", href: "https://panel.madhouseminers.com" }
 ];
