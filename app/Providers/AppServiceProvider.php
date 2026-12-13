@@ -28,7 +28,7 @@ class AppServiceProvider extends ServiceProvider
     {
         $this->configureDefaults();
 
-        DevCommands::artisan('schedule:work');
+        DevCommands::artisan('horizon');
 
         View::composer('*', SeasonViewComposer::class);
     }

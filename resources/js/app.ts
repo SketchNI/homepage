@@ -6,8 +6,6 @@ import Vue3Toastify, { type ToastContainerOptions} from "vue3-toastify";
 import 'vue3-toastify/dist/index.css';
 import VueTooltip from 'vue3-tooltip';
 import 'vue3-tooltip/tooltip.css';
-import "./../css/glass.css";
-import "./../css/transitions.css"
 
 const emitter = mitt();
 
