@@ -11,22 +11,33 @@
         "types:check": "vue-tsc --noEmit"
     },
     "dependencies": {
+        "@headlessui/tailwindcss": "^0.2.2",
+        "@headlessui/vue": "^1.7.23",
         "@inertiajs/vite": "^3.0.0",
         "@inertiajs/vue3": "^3.0.0",
+        "@lucide/vue": "^1.80.0",
         "@tailwindcss/vite": "^4.1.11",
         "@vitejs/plugin-vue": "^6.0.0",
         "clsx": "^2.1.1",
         "concurrently": "^10.0.3",
+        "fontaine": "^1.1.0",
         "laravel-vite-plugin": "^3.1",
+        "mitt": "^3.0.1",
         "tailwind-merge": "^3.2.0",
         "tailwindcss": "^4.1.1",
         "typescript": "^5.2.2",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
-        "vue": "^3.5.13"
+        "vue": "^3.5.13",
+        "vue3-shortkey": "^4.0.0",
+        "vue3-toastify": "^0.2.9",
+        "vue3-tooltip": "^2.3.0"
     },
     "devDependencies": {
+        "@laravel/echo-vue": "^2.6.3",
         "@laravel/vite-plugin-wayfinder": "^0.1.3",
         "@types/node": "^22.13.5",
+        "laravel-echo": "^2.6.3",
+        "pusher-js": "^8.6.0",
         "vite-plus": "1.8.0",
         "vue-tsc": "^3.3.13"
     },

@@ -35,4 +35,8 @@ return [
         ],
     ],
 
+    'open_weather' => [
+        'key' => env('WEATHER_API_KEY'),
+    ]
+
 ];

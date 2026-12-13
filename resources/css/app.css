@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+@import 'glass.css';
+@import 'transitions.css';
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
@@ -8,4 +10,176 @@
         Instrument Sans, ui-sans-serif, system-ui, sans-serif,
         'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
         'Noto Color Emoji';
+}
+
+:root {
+    --tooltip-primary-background: rgba(255, 255, 255, 0.8);
+    --tooltip-primary-backdrop-filter: blur(10px);
+    --tooltip-primary-border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@theme {
+    --color-gray-50: var(--color-neutral-50);
+    --color-gray-100: var(--color-neutral-100);
+    --color-gray-200: var(--color-neutral-200);
+    --color-gray-300: var(--color-neutral-300);
+    --color-gray-400: var(--color-neutral-400);
+    --color-gray-500: var(--color-neutral-500);
+    --color-gray-600: var(--color-neutral-600);
+    --color-gray-700: var(--color-neutral-700);
+    --color-gray-800: var(--color-neutral-800);
+    --color-gray-900: var(--color-neutral-900);
+    --color-gray-950: var(--color-neutral-950);
+
+    --seasonal-color: var(--hover-bg);
+    --color-seasonal: var(--seasonal-color);
+}
+
+html,
+body {
+    overflow-x: clip;
+}
+
+a {
+    @apply font-medium text-gray-300 border-b border-transparent;
+    @apply hover:text-blue-300 hover:border-blue-300 visited:text-purple-400 hover:rounded-full;
+    @apply transition duration-150 ease-in;
+}
+
+body {
+    @apply h-screen bg-neutral-950 subpixel-antialiased;
+}
+
+#background {
+    @apply fixed inset-0 w-full h-full -z-50;
+    background-image: var(--background-image);
+    background-size: cover;
+}
+
+#app {
+    @apply z-10 bg-neutral-950/50 h-full;
+}
+
+
+.footer-wrapper {
+    @apply lg:absolute left-4 right-4 bottom-0 top-auto;
+}
+
+footer {
+    @apply flex flex-col space-y-6 lg:space-y-0 lg:flex-row justify-between p-4 text-gray-400 items-end;
+}
+
+.footer-links {
+    @apply mt-6 text-sm lg:mt-0 p-4;
+
+    & > div > a {
+        @apply hover:rounded-none!;
+    }
+}
+
+.icons {
+    @apply grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 max-w-4xl lg:pt-4;
+
+    & > a:hover {
+        background: var(--hover-bg);
+    }
+}
+
+.icons > a {
+    @apply flex flex-col items-center justify-items-center justify-center p-4 rounded-sm
+    border-none transition duration-150 ease-in;
+}
+
+.icons > a > img {
+    @apply h-12 mx-auto;
+}
+
+.icons > a > p {
+    @apply text-base text-gray-100 font-normal mt-1.5 text-center;
+}
+
+.searchbox {
+    @apply block w-full border-2 border-r-0 border-gray-600 py-2.5 px-4 md:rounded-l-sm
+    text-gray-200 bg-gray-800 ring-gray-600 placeholder:text-neutral-400
+    focus:outline-none focus:border-blue-500/70  sm:leading-6 text-lg outline-0 outline-none
+    transition duration-150 ease-in;
+}
+
+.search-btn {
+    @apply font-medium text-white bg-blue-500/70 md:rounded-r-sm px-2 w-24 text-lg
+    hover:bg-red-500/70 focus-visible:outline-none border-none
+    transition duration-150 ease-in;
+}
+
+.search-help-text {
+    @apply text-xs pt-2 font-medium text-gray-400;
+}
+
+kbd {
+    @apply border border-gray-600 rounded-sm px-1 py-0.5 font-mono text-white bg-gray-800;
+}
+
+.button {
+    @apply inline-flex items-center gap-x-1.5 rounded-md bg-blue-500 px-2.5 py-1.5 text-sm
+    font-semibold text-white hover:bg-blue-400 focus-visible:outline focus-visible:outline-2
+    focus-visible:outline-offset-2 focus-visible:outline-blue-500
+    transition duration-150 ease-in;
+}
+
+.panel {
+    @apply fixed top-0 right-0 text-left h-screen w-96;
+}
+
+.panel-header {
+    @apply flex justify-between border-b border-gray-400/50 bg-black/40 px-3 py-4 text-lg font-medium text-gray-200;
+}
+
+.panel-body {
+    @apply text-white relative flex flex-col space-y-6 lg:space-y-0;
+}
+
+.name-input {
+    @apply block w-full rounded-md bg-white/5 px-3 py-1.5 text-base text-white outline-1
+    -outline-offset-1 outline-white/10 placeholder:text-gray-500 focus:outline-2
+    focus:-outline-offset-2 focus:outline-[--seasonal-color] sm:text-sm/6;
+    @apply transition duration-150 ease-in;
+}
+
+._button {
+    @apply leading-5 select-none text-lg font-bold rounded-md px-3.5 py-2.5 cursor-pointer block relative bg-clip-padding
+    opacity-90 whitespace-nowrap;
+    color: rgba(0, 0, 0, 0.63);
+    text-shadow: 0 1px 1px rgba(255, 255, 255, 0.37);
+    border: 1px solid #2a3f56;
+    box-shadow: 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 2px rgba(255, 255, 255, 0.7) inset;
+
+    &.success {
+        @apply bg-emerald-600;
+    }
+
+    &.primary {
+        @apply bg-blue-600 text-white;
+    }
+
+    &.secondary {
+        @apply bg-gray-600 text-white;
+        text-shadow: 0 1px 1px rgba(0, 0, 0, 0.37);
+    }
+
+    &:has(> *) {
+        @apply inline-flex items-center justify-center space-x-2;
+    }
+
+    &.sm {
+        @apply text-sm p-1.5;
+    }
+}
+
+label, #username {
+    @apply text-sm/6 font-medium text-white;
+}
+
+.hide {
+    @apply absolute! z-10 overflow-visible top-1 right-2 hover:bg-red-600/40 rounded-sm hover:shadow-sm group-hover:text-black p-1;
+    @apply transition duration-150 ease-in;
 }
