@@ -35,7 +35,7 @@ importers:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.2.1
-        version: 5.2.1(vite@6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.7.0))(vue@3.5.13(typescript@5.7.3))
+        version: 5.2.1(vite@6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.9.1))(vue@3.5.13(typescript@5.7.3))
       sass:
         specifier: ^1.85.0
         version: 1.85.0
@@ -44,7 +44,7 @@ importers:
         version: 5.7.3
       vite:
         specifier: ^6.4.3
-        version: 6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.7.0)
+        version: 6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.9.1)
       vue-tsc:
         specifier: ^2.2.2
         version: 2.2.2(typescript@5.7.3)
@@ -1510,9 +1510,9 @@ packages:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
     engines: {node: '>=10'}
 
-  yaml@2.7.0:
-    resolution: {integrity: sha512-+hSoy/QHluxmC9kCIJyL/uyFmLmc+e5CFR5Wa+bpIhIj85LVb9ZH2nVnqrHoSvKogwODv0ClqZkmiSSaIH5LTA==}
-    engines: {node: '>= 14'}
+  yaml@2.9.1:
+    resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
+    engines: {node: '>= 14.6'}
     hasBin: true
 
   yargs-parser@20.2.9:
@@ -1809,9 +1809,9 @@ snapshots:
 
   '@types/lodash@4.17.15': {}
 
-  '@vitejs/plugin-vue@5.2.1(vite@6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.7.0))(vue@3.5.13(typescript@5.7.3))':
+  '@vitejs/plugin-vue@5.2.1(vite@6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.9.1))(vue@3.5.13(typescript@5.7.3))':
     dependencies:
-      vite: 6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.7.0)
+      vite: 6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.9.1)
       vue: 3.5.13(typescript@5.7.3)
 
   '@volar/language-core@2.4.11':
@@ -2482,7 +2482,7 @@ snapshots:
   postcss-load-config@4.0.2(postcss@8.5.23):
     dependencies:
       lilconfig: 3.1.3
-      yaml: 2.7.0
+      yaml: 2.9.1
     optionalDependencies:
       postcss: 8.5.23
 
@@ -2796,7 +2796,7 @@ snapshots:
       replace-ext: 2.0.0
       teex: 1.0.1
 
-  vite@6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.7.0):
+  vite@6.4.3(jiti@1.21.7)(sass@1.85.0)(yaml@2.9.1):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
@@ -2808,7 +2808,7 @@ snapshots:
       fsevents: 2.3.3
       jiti: 1.21.7
       sass: 1.85.0
-      yaml: 2.7.0
+      yaml: 2.9.1
 
   vscode-uri@3.1.0: {}
 
@@ -2857,7 +2857,7 @@ snapshots:
 
   y18n@5.0.8: {}
 
-  yaml@2.7.0: {}
+  yaml@2.9.1: {}
 
   yargs-parser@20.2.9: {}
 
