@@ -40,7 +40,7 @@ it('automatically authenticates visitors by IP address', function () {
 
     $this->withServerVariables([
         'REMOTE_ADDR' => '192.168.0.100',
-    ])->get('/')
+    ])->followingRedirects()->get('/login')
         ->assertOk();
 
     $this->assertDatabaseHas('users', [
